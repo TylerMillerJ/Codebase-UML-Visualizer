@@ -1,6 +1,10 @@
-# CodeMap
+# Codebase UML Visualizer
 
 A live, interactive UML and call-graph view of your codebase. It sits next to your editor and redraws every time you save.
+
+![Whole codebase: every file as a frame, with structs, classes and functions as UML boxes and lines for calls, creation, params, fields and inheritance](docs/overview.png)
+
+![Selecting a method highlights what it calls and what calls it; the side panel shows its signature, callers, data types and source](docs/detail.png)
 
 - **Functions and methods** are boxes that show their parameters and return types.
 - **Structs, classes, enums, interfaces and traits** are UML boxes. Each one lists its fields (with types) and its methods.
@@ -95,3 +99,4 @@ Python files are parsed with Python's real `ast` module. The other languages use
 
 - `codemap.py`: the whole app, a single file. This is the only file you need.
 - `src/`: the same code split up for editing (`parsers.py`, `server.py`, `ui.html`). `python build.py` bundles it back into `codemap.py`.
+- `docs/`: the screenshots used in this README.
