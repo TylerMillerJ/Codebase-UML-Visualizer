@@ -1,6 +1,6 @@
 # Codebase UML Visualizer
 
-Since AI is coding many projects at rapid paces and codebases already made very large codebases can be complex to understand, here is a visualization tool I am working on to help track and visual codebases, changes over time, visualize relationships and dependencies with support for Python, JavaScript, TypeScript (incl. JSX/TSX), C, C++, C#, Java, Go, Rust.
+Since AI is coding many projects at rapid paces which is hard to consume, and second, very large codebases can be difficult to learn for new programmers on the project, here is a visualization tool I am working on to help track and visual codebases, changes over time, visualize relationships and dependencies with support for Python, JavaScript, TypeScript (incl. JSX/TSX), C, C++, C#, Java, Go, Rust.
 
 A live, interactive UML and call-graph view of your codebase. It sits next to your editor and redraws every time you save.
 
